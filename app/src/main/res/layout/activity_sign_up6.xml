@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Patryk Malinowski-->
+<!--R00210173-->
+<!--HealthAI Android App-->
+
+<!-- ConstraintLayout is the root layout for this activity -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/panel_gradient"
+    tools:context=".SignUpActivity6">
+
+
+    <!-- Continue Button -->
+    <Button
+        android:id="@+id/buttonContinueRegistration"
+        android:layout_width="319dp"
+        android:layout_height="68dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="@color/defaultButtonColor"
+        android:enabled="true"
+        android:text="@string/continue_string"
+        android:textColor="#FFFFFF"
+        app:layout_constraintBottom_toTopOf="@+id/textViewAlreadyHaveAnAccount"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- "Already Have An Account?" TextView -->
+    <TextView
+        android:id="@+id/textViewAlreadyHaveAnAccount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:text="@string/already_have_an_account_login_here"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+    <!-- Registration heading/title on top of page TextView -->
+    <TextView
+        android:id="@+id/textViewRegistrationHeading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="@string/registration"
+        android:textColor="@color/white"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- ScrollView -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="260dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/buttonContinueRegistration"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewRegistrationHeading">
+
+        <!-- Vertical LinearLayout -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+            <!-- Horizontal LinearLayout for EditText 1 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Breast Cancer"
+                android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+                android:textColor="@color/white" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textViewRegistrationHeading">
+
+                <!-- Value heading label above EditText -->
+                <TextView
+                    android:id="@+id/textViewSeekBarheading1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Radius Mean \n(6.98 - 28.1):"
+                    android:textColor="@color/white" />
+
+                <!-- Value label above EditText -->
+                <EditText
+                    android:id="@+id/editText1"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="12dp"
+                    android:inputType="numberDecimal"
+                    android:text="6.98"
+                    android:textColor="@color/white" />
+            </LinearLayout>
+
+
+            <!-- Horizontal LinearLayout for EditText 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textViewRegistrationHeading">
+
+                <!-- Value heading label above EditText -->
+                <TextView
+                    android:id="@+id/textViewSeekBarheading2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Texture Mean \n(9.71 - 39.3):"
+                    android:textColor="@color/white" />
+
+                <!-- Value label above EditText -->
+                <EditText
+                    android:id="@+id/editText2"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="12dp"
+                    android:inputType="numberDecimal"
+                    android:text="9.71"
+                    android:textColor="@color/white" />
+
+            </LinearLayout>
+
+
+            <!-- Horizontal LinearLayout for EditText 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textViewRegistrationHeading">
+
+                <!-- Value heading label above EditText -->
+                <TextView
+                    android:id="@+id/textViewSeekBarheading3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Perimeter Mean \n(43.8 - 189):"
+                    android:textColor="@color/white" />
+
+                <!-- Value label above EditText -->
+                <EditText
+                    android:id="@+id/editText3"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="12dp"
+                    android:inputType="numberDecimal"
+                    android:text="43.8"
+                    android:textColor="@color/white" />
+
+
+            </LinearLayout>
+
+
+            <!-- Horizontal LinearLayout for EditText 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textViewRegistrationHeading">
+
+
+                <!-- Value heading label above EditText -->
+                <TextView
+                    android:id="@+id/textViewSeekBarheading4"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Area Mean \n(144 - 2500):"
+                    android:textColor="@color/white" />
+
+                <!-- Value label above EditText -->
+                <EditText
+                    android:id="@+id/editText4"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="12dp"
+                    android:inputType="numberDecimal"
+                    android:text="144"
+                    android:textColor="@color/white" />
+
+            </LinearLayout>
+
+
+            <!-- Horizontal LinearLayout for EditText 5 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textViewRegistrationHeading">
+
+                <!-- Value heading label above EditText -->
+                <TextView
+                    android:id="@+id/textViewSeekBarheading5"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Smoothness Mean \n(0.05 - 0.16):"
+                    android:textColor="@color/white" />
+
+                <!-- Value label above EditText -->
+                <EditText
+                    android:id="@+id/editText5"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="12dp"
+                    android:inputType="numberDecimal"
+                    android:text="0.05"
+                    android:textColor="@color/white" />
+
+            </LinearLayout>
+
+
+            <!-- Horizontal LinearLayout for EditText 6 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textViewRegistrationHeading">
+
+
+                <!-- Value heading label above EditText -->
+                <TextView
+                    android:id="@+id/textViewSeekBarheading6"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Compactness Mean \n(0.02 - 0.35):"
+                    android:textColor="@color/white" />
+
+                <!-- Value label above EditText -->
+                <EditText
+                    android:id="@+id/editText6"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="12dp"
+                    android:inputType="numberDecimal"
+                    android:text="0.02"
+                    android:textColor="@color/white" />
+
+            </LinearLayout>
+
+
+            <!-- Horizontal LinearLayout for EditText 7 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textViewRegistrationHeading">
+
+                <!-- Value heading label above EditText -->
+                <TextView
+                    android:id="@+id/textViewSeekBarheading7"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Concavity Mean \n(0 - 0.43):"
+                    android:textColor="@color/white" />
+
+                <!-- Value label above EditText -->
+                <EditText
+                    android:id="@+id/editText7"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="12dp"
+                    android:inputType="numberDecimal"
+                    android:text="0"
+                    android:textColor="@color/white" />
+
+
+            </LinearLayout>
+
+
+            <!-- Horizontal LinearLayout for EditText 8 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textViewRegistrationHeading">
+
+                <!-- Value heading label above EditText -->
+                <TextView
+                    android:id="@+id/textViewSeekBarheading8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Concave Points \n(0 - 0.2):"
+                    android:textColor="@color/white" />
+
+                <!-- Value label above EditText -->
+                <EditText
+                    android:id="@+id/editText8"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="12dp"
+                    android:inputType="numberDecimal"
+                    android:text="0"
+                    android:textColor="@color/white" />
+
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

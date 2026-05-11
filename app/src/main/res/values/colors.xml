@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Patryk Malinowski-->
+<!--R00210173-->
+<!--HealthAI Android App-->
+
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="greenCheck">#34B233</color>
+    <color name="grayCheck">#DCDCDC</color>
+    <color name="defaultButtonColor">#BB8AF4</color>
+    <color name="unclickableButtonGray">#DCDCDC</color>
+    <color name="toolbar_colour">#A20BBD</color>
+    <color name="panel_start">#F56BD2</color>
+    <color name="panel_end">#A20BBD</color>
+    <color name="light_purple">#F3E5F5</color>
+
+
+</resources>
