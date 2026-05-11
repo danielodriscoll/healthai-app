@@ -1,7 +1,4 @@
-// Patryk Malinowski
-// R00210173
-// HealthAI Android App
-
+﻿
 package com.example.healthai;
 
 import androidx.annotation.NonNull;
@@ -170,7 +167,7 @@ public class LungPredictionModelActivity extends AppCompatActivity {
 
     // Method to make a call to the server with the user's data to retrieve a prediction
     void callURL(int genderInteger, int age, long airPollution, long alcoholConsumption, long dustExposure, long geneticRisk, long balancedDiet, long obesity, long smoker, long passiveSmoker, long chestPain, long coughingBlood, long fatigue, long weightLoss, long shortnessBreath, long wheezing, long swallowDifficulty, long clubbingNails, long snore) {
-        String url = "https://healthiai-predict.onrender.com/predict_lung";
+        String url = "YOUR_LUNG_PREDICTION_API_URL";
 
 
         // Construct the JSON body for the API request

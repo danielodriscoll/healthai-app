@@ -1,7 +1,4 @@
-// Patryk Malinowski
-// R00210173
-// HealthAI Android App
-
+﻿
 package com.example.healthai;
 
 import androidx.annotation.NonNull;
@@ -111,7 +108,7 @@ public class BreastPredictionModelActivity extends AppCompatActivity {
     // Method to make a call to the server with the user's data to retrieve a prediction
     void callURL(Double radiusMean, Double textureMean, Double perimeterMean, Double areaMean, Double smoothnessMean,
                  Double compactnessMean, Double concavityMean, Double concavePoints) {
-        String url = "https://healthiai-predict.onrender.com/predict_breast";
+        String url = "YOUR_BREAST_PREDICTION_API_URL";
 
 
         // Construct the JSON body for the API request

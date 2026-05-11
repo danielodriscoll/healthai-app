@@ -1,7 +1,4 @@
-// Patryk Malinowski
-// R00210173
-// HealthAI Android App
-/*
+﻿/*
 
 Followed tutorial by "Easy Tuto"
 Youtube Link: https://www.youtube.com/watch?v=ahhze_u5ZUs
@@ -125,7 +122,7 @@ public class ChatbotActivity extends AppCompatActivity {
 
     // Method to make a call to the server with the user's question
     void callURL(String question) {
-        String url = "https://healthai-heroku-1a596fab2241.herokuapp.com/api/ask-gpt3";
+        String url = "YOUR_CHATBOT_API_URL";
 
         // Add a "..." message to indicate that the chatbot is processing
         messageList.add(new Message("... ", Message.SENT_BY_BOT));

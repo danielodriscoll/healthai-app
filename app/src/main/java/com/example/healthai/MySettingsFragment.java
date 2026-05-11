@@ -1,4 +1,4 @@
-package com.example.healthai;
+﻿package com.example.healthai;
 
 import android.content.SharedPreferences;
 import android.os.Bundle;

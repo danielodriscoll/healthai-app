@@ -1,7 +1,4 @@
-// Patryk Malinowski
-// R00210173
-// HealthAI Android App
-
+﻿
 
 /*
 
